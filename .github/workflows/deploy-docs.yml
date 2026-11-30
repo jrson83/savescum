@@ -41,7 +41,7 @@ jobs:
         run: pnpm run build:docs
 
       - name: Deploy to Server
-        uses: burnett01/rsync-deployments@33214bd98ba4ac2be90f5976672b3f030fce9ce4 # 7.1.0
+        uses: burnett01/rsync-deployments@b8733f9f81fe2d9c29b756e57cd373429be7bae2 # 9.0.4
         with:
           switches: -avzr --delete
           path: "./docs/dist/*"
